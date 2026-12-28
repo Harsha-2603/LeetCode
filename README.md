@@ -469,6 +469,7 @@ A collection of LeetCode problem solutions with detailed approaches, examples, a
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Harsha-2603/LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harsha-2603/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Tournament Sort
 | Problem Name | Difficulty |
